@@ -1,0 +1,11 @@
+openai>=2.0
+httpx
+pillow
+pathvalidate
+pandas
+tqdm
+rich
+python-dotenv
+matplotlib
+seaborn
+openpyxl
